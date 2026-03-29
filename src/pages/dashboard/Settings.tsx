@@ -11,7 +11,7 @@ export const Settings = () => {
   
   // Meta Pixel States
   const [pixelStep, setPixelStep] = useState(1);
-  const [pixelId, setPixelId] = useState('19283746500');
+  const [pixelId] = useState('19283746500');
 
   // Switch component (Toggle)
   const Toggle = ({ defaultChecked = false, label, description }: { defaultChecked?: boolean, label: string, description: string }) => {
